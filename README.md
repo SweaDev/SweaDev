@@ -11,7 +11,7 @@
 
 ✅ 🏆✨ Won the [Alibaba Cloud Game Development Hackathon on Dev.to](https://dev.to/devteam/congrats-to-the-alibaba-cloud-web-game-challenge-winners-2a3m) with my Game [Robonaut's Quest to Black Hole](https://dev.to/fm/robonauts-quest-on-alibaba-cloud-497l).
 
-## ✅ Top Recent DEV.to Posts:
+## 🖋️ Top Recent DEV.to Posts:
 
 - [Stand-In Studio: I Automated How Much of You Others See in Video Calls, with SmartSpectra! 📸](https://dev.to/fm/stand-in-studio-i-automated-how-much-of-you-others-see-in-video-calls-with-smartspectra-5bo8).
 - [Don't Stop Believing in Foundational Knowledge 🙏🏼](https://dev.to/fm/dont-stop-believing-in-foundational-knowledge-5e07).
