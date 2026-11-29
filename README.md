@@ -2,6 +2,7 @@
 
 ## 🛠️ I’m currently working on:
 
+- [ ] 👻 [Ghostify Feed | Browser Plugin](https://github.com/SweaDev/ghostify)
 - [ ] 🔭 Experimenting with SWEA (Software Engineering Automation): Automating Software Engineering with AI in a way that empowers Software Engineers.
 
 ## 🏆 Recent Wins:
