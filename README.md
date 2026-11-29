@@ -24,7 +24,7 @@
 
 - **High Level Skills:** Software Architecture, Software Engineering, DevOps, Problem Solving, Clear Communication, Writing.
 
-- **Language Agnostic:** Over the last 20+ years, I've worked with so many things, that at this point, I need just around two weeks to become good enough in any programming language, platform or tool to work professionally, even without using AI. This is not me bragging, I think this is true for anyone who has a diverse working knowledge in Software Development industry for a very long time.
+- **Language/Platform Agnostic:** Over the last 20+ years, I've worked with so many things, that at this point, I need just around two weeks to become good enough in any programming language, platform or tool to work professionally, even without using AI. This is not me bragging, I think this is true for anyone who has a diverse working knowledge in Software Development industry for a very long time.
 
 ## 📈 Learning list:
 
